@@ -16,6 +16,8 @@
 
 **Hearth** — a set of file formats built to replace common ones, with smaller footprints on large files. Ships with an app and CLI for encryption and other advanced ops.
 
+**pillbase** - Name brand and generic medications arent the same and generic medications can have serious effects. Pillbase will let you search for the manufacturer of your meds along with FDA warnings and more. The site will go live soon at pillbase.blaise.wtf
+
 ### About Me
 
 I have an obsession over tech, and am figuring out what path I want to take.
