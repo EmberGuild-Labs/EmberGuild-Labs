@@ -10,11 +10,9 @@
 
 ### 🔭 Currently building
 
-**CanvasMax** — an alternative to BetterCampus with the same core features, minus the $120/year price tag.
+**Stela** — a calm screen time app for iPhone and iPad that actually holds the line. Apps rest once your daily hour is up, loosening a limit takes a one-minute pause and a few math problems, and streaks come with a grace day each week. Built on Apple's Screen Time APIs, so nothing ever leaves your device. $15 once, no subscription. More at [getstela.blaise.wtf](https://getstela.blaise.wtf).
 
 **Project Oryn** — a privacy-first browser: auto-connects to Tor, spoofs device fingerprinting.
-
-**Hearth** — a set of file formats built to replace common ones, with smaller footprints on large files. Ships with an app and CLI for encryption and other advanced ops.
 
 **pillbase** - Name brand and generic medications arent the same and generic medications can have serious effects. Pillbase will let you search for the manufacturer of your meds along with FDA warnings and more. The site will go live soon at pillbase.blaise.wtf
 
