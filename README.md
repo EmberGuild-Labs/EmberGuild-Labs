@@ -10,7 +10,7 @@
 
 ### 🔭 Currently building
 
-**Stela** — a calm screen time app for iPhone and iPad that actually holds the line. Apps rest once your daily hour is up, loosening a limit takes a one-minute pause and a few math problems, and streaks come with a grace day each week. Built on Apple's Screen Time APIs, so nothing ever leaves your device. $15 once, no subscription. More at [getstela.blaise.wtf](https://getstela.blaise.wtf).
+**Stela** — a calm screen time app for iPhone and iPad that actually holds the line. Apps rest once your daily hour is up, loosening a limit takes a one-minute pause and a few math problems, and streaks come with a grace day each week. Built on Apple's Screen Time APIs, so nothing ever leaves your device. $14.99 once, no subscription, no ads ever. More at [getstela.blaise.wtf](https://getstela.blaise.wtf).
 
 **Project Oryn** — a privacy-first browser: auto-connects to Tor, spoofs device fingerprinting.
 
